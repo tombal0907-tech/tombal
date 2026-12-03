@@ -13,5 +13,10 @@ $name = "Tomas";
     <p>
 <?php echo "hej $name"; ?>
     <p>
+    <form method="POST">
+        <input type="text">
+        <input type="password">
+        <button type="submit">Logga in</button>
+</form>
 </body>
 </html>
