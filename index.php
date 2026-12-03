@@ -1,8 +1,6 @@
 <?php
-
-phpinfo();
-echo "HEJ";
-
+$value = 1;
+echo $value;
 ?>
 <!DOCTYPE html>
 <html lang="en">
