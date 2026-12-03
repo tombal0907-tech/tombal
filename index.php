@@ -11,7 +11,7 @@ echo $value;
 </head>
 <body>
     <p>
-<?php echo "hej $name" ?>
+<?php echo "hej $name"; ?>
     <p>
 </body>
 </html>
