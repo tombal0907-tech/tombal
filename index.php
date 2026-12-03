@@ -1,5 +1,5 @@
 <?php
-$value = 1;
+$name = Tomas;
 echo $value;
 ?>
 <!DOCTYPE html>
@@ -10,6 +10,8 @@ echo $value;
     <title>Document</title>
 </head>
 <body>
-    
+    <p>
+<?php echo "hej $name" ?>
+    <p>
 </body>
 </html>
