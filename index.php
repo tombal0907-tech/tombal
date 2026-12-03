@@ -20,7 +20,7 @@ echo $password;
     <p>
     <form method="POST">
         <input type="text" name="username">
-        <input type="password">
+        <input type="password" name="password">
         <button type="submit">Logga in</button>
 </form>
 </body>
