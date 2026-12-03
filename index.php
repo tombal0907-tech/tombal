@@ -19,8 +19,8 @@ echo $password;
 <?php echo "hej $name"; ?>
     <p>
     <form method="POST">
-        <input type="text" name="username">
-        <input type="password" name="password">
+        <input type="text" name="username" placeholder="Username">
+        <input type="password" name="password" placeholder="password">
         <button type="submit">Logga in</button>
 </form>
 </body>
