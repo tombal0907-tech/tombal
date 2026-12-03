@@ -1,6 +1,6 @@
 <?php
-$name = ""Tomas";
-echo $value;
+$name = "Tomas";
+
 ?>
 <!DOCTYPE html>
 <html lang="en">
