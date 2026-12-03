@@ -1,5 +1,5 @@
 <?php
-$name = Tomas;
+$name = ""Tomas";
 echo $value;
 ?>
 <!DOCTYPE html>
