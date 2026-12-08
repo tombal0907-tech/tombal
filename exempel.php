@@ -6,7 +6,7 @@ $ålder = 17;
 
 echo $namn;
 $namn = $_GET["name"];
-$ålder = $_GET["age"];
+$ålder = $_GET["ålder"];
 
 ?>
 
