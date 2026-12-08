@@ -6,6 +6,8 @@ $ålder = 17;
 
 echo $namn;
 $namn = $_GET["name"];
+$ålder = $_GET["age"];
+
 ?>
 
 <!DOCTYPE html>
@@ -16,6 +18,7 @@ $namn = $_GET["name"];
     <title>Document</title>
 </head>
 <body>
-    <h1>Välkomen <?php echo $namn ?> </h1>
+    <h1>Välkomen <?php echo $namn; ?> </h1>
+    <h1>Du är <?php echo $ålder; ?> år gammal.</h1>
 </body>
 </html>
