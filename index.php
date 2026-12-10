@@ -3,19 +3,20 @@
 $inmatat_lösenord = $_GET["password"];
 $rätt_lösenord = "ABC123_";
 
+if(isset($GET_["password"])){
+
+}
 if($inmatat_lösenord == $rätt_lösenord){
     echo "DU HAR LOGGAT IN.";
 
 } else {
     echo "fel lösenord";
+} else {
+    echo "vänligen skriv in dit lösenord";
 }
 
 
-
-
 ?>
-
-
 
 <!DOCTYPE html>
 
