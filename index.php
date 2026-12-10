@@ -12,6 +12,7 @@ if(isset($_SESSION["logged_in"])){
     if(isset($_GET["password"])) {
         if($inmatat_lösenord == $rätt_lösenord){
             $_SESSION["logged_in"] = true;
+            $_SESSION["name"] = $nman;
         } else {
             echo "fel lösenord";
         }
