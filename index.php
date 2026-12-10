@@ -1,13 +1,24 @@
 <?php
-$username = $_POST["username"];
-$password = $_POST["password"];
 
-echo $username;
-echo $password;
+$inmatat_lösenord = $_GET["password"];
+$rätt_lösenord = "ABC123_";
+
+if($inmatat_lösenord == $rätt_lösenord){
+    echo "DU HAR LOGGAT IN.";
+
+} else {
+    echo "fel lösenord";
+}
+
+
 
 
 ?>
+
+
+
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -15,13 +26,6 @@ echo $password;
     <title>Document</title>
 </head>
 <body>
-    <p>
-<?php echo "hej $name"; ?>
-    <p>
-    <form method="POST">
-        <input type="text" name="username" placeholder="Username">
-        <input type="password" name="password" placeholder="password">
-        <button type="submit">Logga in</button>
-</form>
+    
 </body>
 </html>
