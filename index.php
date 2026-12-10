@@ -3,7 +3,6 @@
 $inmatat_lösenord = $_GET["password"];
 $rätt_lösenord = "ABC123_";
 session_start();
-$_SESSION[""]
 
 if(isset($_SESSION["logged_in"])){
     echo "Du är inloggad"
