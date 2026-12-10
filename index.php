@@ -1,5 +1,6 @@
 <?php
 session_start();
+$correctPassword = "ABC123_";
 if($_SERVER["REQUEST_METHOD"] == "POST") {
     $username = $_POST["username"];
     $password = $POST["password"];
