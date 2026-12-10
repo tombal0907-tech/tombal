@@ -7,16 +7,15 @@ session_start();
 if(isset($_SESSION["logged_in"])){
     echo "Du är inloggad";
 } else {
-    if(isset($_GET["password"]))
-
-if($inmatat_lösenord == $rätt_lösenord){
-  $_SESSION["logged_in"] = true;
-
-} else {
-    echo "fel lösenord";
-} else {
-    echo "vänligen skriv in dit lösenord";
-}
+    if(isset($_GET["password"])) {
+        if($inmatat_lösenord == $rätt_lösenord){
+            $_SESSION["logged_in"] = true;
+        } else {
+            echo "fel lösenord";
+        }
+    } else {
+        echo "vänligen skriv in dit lösenord";
+    }
 }
 
 
