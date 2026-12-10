@@ -2,9 +2,14 @@
 
 $inmatat_lösenord = $_GET["password"];
 $rätt_lösenord = "ABC123_";
+session_start();
+$_SESSION[""]
 
-if(isset($_GET["password"]))
-    
+if(isset($_SESSION["logged_in"])){
+    echo "Du är inloggad"
+} else {
+    if(isset($_GET["password"]))
+
 if($inmatat_lösenord == $rätt_lösenord){
     echo "DU HAR LOGGAT IN.";
 
@@ -12,6 +17,7 @@ if($inmatat_lösenord == $rätt_lösenord){
     echo "fel lösenord";
 } else {
     echo "vänligen skriv in dit lösenord";
+}
 }
 
 
