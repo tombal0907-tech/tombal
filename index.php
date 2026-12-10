@@ -3,9 +3,8 @@
 $inmatat_lösenord = $_GET["password"];
 $rätt_lösenord = "ABC123_";
 
-if(isset($_GET["password"])){
-
-}
+if(isset($_GET["password"]))
+    
 if($inmatat_lösenord == $rätt_lösenord){
     echo "DU HAR LOGGAT IN.";
 
