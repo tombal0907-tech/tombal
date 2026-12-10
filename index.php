@@ -5,7 +5,7 @@ $rätt_lösenord = "ABC123_";
 session_start();
 
 if(isset($_SESSION["logged_in"])){
-    echo "Du är inloggad"
+    echo "Du är inloggad";
 } else {
     if(isset($_GET["password"]))
 
